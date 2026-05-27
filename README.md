@@ -1,4 +1,4 @@
-# Tauri + React + Typescript - OVELIX
+# Tauri + React + Typescript - OVELIX (Open Visual Environment Layout Integrated eXperience)
 
 This template should help get you started developing with Tauri, React and Typescript in Vite.
 
